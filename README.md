@@ -1,4 +1,5 @@
 # 🩺 Agendamento Médico
+## Feito com Claude
 
 Projeto desenvolvido com o objetivo de aplicar conceitos de Arquitetura Hexagonal (Ports & Adapters) utilizando Spring Boot, 
 explorando boas práticas de desenvolvimento, separação de responsabilidades, autenticação com JWT, DTOs, persistência com Spring Data JPA e banco de dados H2.
